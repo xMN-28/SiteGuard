@@ -4,13 +4,13 @@ SiteGuard AI is a construction-site PPE detection project built around a custom 
 
 ## Demo
 
-The web UI can toggle annotation groups independently. This demo uses the included example image with mask detection turned off and only people, helmets, and safety vests enabled.
+The web UI can toggle annotation groups independently. This run has mask detection turned off and only people, helmets, and safety vests enabled. SiteGuard detected all four workers with their helmets and vests, producing a 100% compliance score.
 
 ![SiteGuard web UI demo](docs/assets/siteguard-demo.png)
 
-Example input:
+Annotated output from SiteGuard:
 
-![Construction-site example image](docs/assets/siteguard-example.png)
+![SiteGuard annotated construction-site result](docs/assets/siteguard-output.jpg)
 
 ## Dataset Findings
 
