@@ -1,0 +1,16 @@
+model: yolov8s.pt
+imgsz: 640
+epochs: 120
+batch: -1
+patience: 25
+optimizer: auto
+device: auto
+project: runs/detect
+name: siteguard-yolov8s
+seed: 42
+cos_lr: true
+close_mosaic: 10
+cache: false
+workers: 8
+pretrained: true
+

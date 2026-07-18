@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+.env
+*.pt
+runs/
+dataset/css-data/
+dataset/results_yolov8n_100e/
+dataset/source_files/
+models/*.pt
+sample_outputs/*
+!sample_outputs/.gitkeep
+app/backend/uploads/
+app/backend/outputs/
